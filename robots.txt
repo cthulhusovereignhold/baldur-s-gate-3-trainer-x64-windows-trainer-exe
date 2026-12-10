@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cthulhusovereignhold.github.io/baldur-s-gate-3-trainer-x64-windows-trainer-exe/sitemap.xml
